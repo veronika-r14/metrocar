@@ -82,9 +82,10 @@
 
 Tableau-доступ до воронки, розподілу попиту за годинами та сегментації за платформами й віком: **[Metrocar Funnel](https://public.tableau.com/app/profile/veronika.rudenko/viz/Project_17660797450000/MetrocarFunnel)**.
 
-<!-- Додайте скриншот дашборду до репозиторію та розкоментуйте рядок нижче.
-![Metrocar dashboard](images/dashboard.png)
--->
+<img width="1408" height="1019" alt="image" src="https://github.com/user-attachments/assets/a94462ef-2242-4620-9878-98ec03b04c2a" />
+<img width="1405" height="1003" alt="image" src="https://github.com/user-attachments/assets/c01c5150-12d9-4abb-8d7f-61d6ace079d8" />
+
+
 
 ## Бізнес-рекомендації
 
